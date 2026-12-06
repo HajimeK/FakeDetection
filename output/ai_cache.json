@@ -1,0 +1,150 @@
+{
+ "a18203620c0cff7d": {
+  "suggests_counterfeit": false,
+  "reason": "説明文は「店舗購入品です。未開封。」という正規品の転売を示す一般的な記述のみで、replicaやOEM・工場直送、外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "5d8f816775a46e7c": {
+  "suggests_counterfeit": true,
+  "reason": "説明文に模倣品を示唆する典型表現「Same as original.」があり、さらに商品名「HANAMl」は末尾が大文字の「I」ではなく小文字の「l」になっていて、ブランド名を似せた表記の可能性もあるため、模倣品の疑いがあります。"
+ },
+ "f262e3df1de1e4ca": {
+  "suggests_counterfeit": false,
+  "reason": "「公式アカウント」「数量限定」「SALE」は一般的な宣伝文句であり、replicaやA級品、工場直送、外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "b3bcaebc91cf034e": {
+  "suggests_counterfeit": true,
+  "reason": "説明文に模倣品の典型表現である「same as original」と「Cheap price!」があり、さらに商品名「HANAMl」は「HANAMI」の「I」を小文字の「l」に置き換えた紛らわしい表記である可能性があるため、模倣品が強く疑われます。"
+ },
+ "beb29e71497f01d6": {
+  "suggests_counterfeit": true,
+  "reason": "「全品 90%OFF」という公式品としては不自然な大幅値引きを「公式アウトレット」と称してうたい、「決済はこちらのリンクから」と外部決済へ誘導しているため、模倣品や詐欺出品が強く疑われます。"
+ },
+ "cd2f2b5afd254a0e": {
+  "suggests_counterfeit": false,
+  "reason": "説明文は「まとめ買いでお得。」という一般的な宣伝文句のみで、replicaやA級品、工場直送、外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "b9da0bb7f7ffde0a": {
+  "suggests_counterfeit": true,
+  "reason": "商品名と説明文に「Replica」と明記され、「same packaging」と正規品と同じ外装であることを強調しているため、模倣品を示唆しています。"
+ },
+ "1a23d7dab6532862": {
+  "suggests_counterfeit": true,
+  "reason": "ブランド名を「H4NAMI」と数字で崩した表記に加え、「Factory direct」（工場直送）と「Same as famous Japanese brand」（有名日本ブランドと同じ）という模倣品を示唆する典型的な表現が含まれているためです。"
+ },
+ "8cd1d0d5106bcd25": {
+  "suggests_counterfeit": false,
+  "reason": "説明文は「正規品を仕入れて販売しています」という正規品の転売を示す一般的な表現と「送料無料」という宣伝文句のみで、replica・A級品・工場直送・外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "bdd1aef63f375a5b": {
+  "suggests_counterfeit": false,
+  "reason": "説明文は「Ready stock. Original.」という在庫ありと正規品をうたう一般的な宣伝文句のみで、replicaや1:1 copy、工場直送、外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "1be20faf6cb96d0f": {
+  "suggests_counterfeit": false,
+  "reason": "「公式ストア限定」「肌の保湿をサポートする美容液」は一般的な宣伝文句にとどまり、replicaやA級品、外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "5a241954e1f3e7e1": {
+  "suggests_counterfeit": true,
+  "reason": "ブランド名「HANAMI」を冠した商品に「OEM 50pcs」「OEM factory supply.」と記載されており、正規ルートではない工場直送の模倣品を示唆しているため。"
+ },
+ "f2d8c58c314aa674": {
+  "suggests_counterfeit": false,
+  "reason": "説明文はベトナム語で「Hàng Nhật chính hãng.」（日本の正規品）と述べるだけで、replica・A級品・工場直送・外部決済への誘導など模倣品を示唆する表現は見当たらず、正規品の転売や並行輸入の一般的な宣伝文句と判断できます。"
+ },
+ "f1e4bc210623630c": {
+  "suggests_counterfeit": true,
+  "reason": "説明文に模倣品を示す「1:1 copy」という表現があり、さらに商品名のブランド表記「HANAMl」は末尾が小文字のl（エル）で正規名を装った紛らわしい綴りの可能性もあるため、模倣品が強く疑われます。"
+ },
+ "3c9f082ffbffc724": {
+  "suggests_counterfeit": true,
+  "reason": "商品名の「Moist Serum Replica」と説明文の「Replica of Japanese best seller.」が、日本の人気商品の複製品であることを明示しており、模倣品を強く示唆しています。"
+ },
+ "5cb22bf23ff7492e": {
+  "suggests_counterfeit": false,
+  "reason": "説明文は「在庫処分のため値下げ。」という一般的な値下げの告知のみで、replicaやA級品、工場直送、外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "2c82a42c2573f5cf": {
+  "suggests_counterfeit": true,
+  "reason": "商品名の「HANAMl」は末尾が大文字の「I」ではなく小文字の「l」になっており、ブランド名を似せた表記の可能性があるうえ、説明文の「Original Japan」も正規品をうたう表現として不自然なため、模倣品の疑いがあります（「Big sale today」自体は一般的な宣伝文句です）。"
+ },
+ "8fc5260e4cc603f9": {
+  "suggests_counterfeit": false,
+  "reason": "「dupe for Japanese HANAMI」「Affordable alternative. Not affiliated.」は正規品を装う表現ではなく、代替品・比較広告の範囲と判断されるため模倣品とまでは言えませんが、ブランド名を商品名に使用している点は商標の観点から別途確認する余地があります。"
+ },
+ "3ee5209e19784b8e": {
+  "suggests_counterfeit": true,
+  "reason": "商品名「Hanami-Style」に加え、説明文の「Inspired by HANAMI. Same effect.」はブランド名を借用して正規品と同等の効果をうたっており、模倣品を示唆する表現です。"
+ },
+ "0d60852ee4f45d90": {
+  "suggests_counterfeit": false,
+  "reason": "「100%正規品！」「タイ発送」は正規品の転売や並行輸入でも一般的に用いられる表現で、それだけでは模倣品を示唆する具体的な表現（replica、A級品、工場直送など）は見当たらないため、テキスト上は模倣品の示唆とは判断しません。"
+ },
+ "8291ec8225b094bf": {
+  "suggests_counterfeit": false,
+  "reason": "「Imported from Japan. Genuine.」は並行輸入品の正規性を述べる一般的な表現であり、replicaやOEM、外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "b8bbacbeab24ac83": {
+  "suggests_counterfeit": false,
+  "reason": "「Japanese style night cream.」という一般的な商品説明のみで、replicaやA級品、工場直送、外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "5f9ce771e939eba8": {
+  "suggests_counterfeit": false,
+  "reason": "「人気の和コスメ風」は特定ブランドの模倣をうたうものではなく一般的な宣伝文句にとどまり、replicaや1:1 copy、工場直送など模倣品を示唆する表現は見当たりません。"
+ },
+ "54112969fa28b69e": {
+  "suggests_counterfeit": true,
+  "reason": "「公式 激安SALE」「公式です！在庫限り80%OFF」と公式をうたいながら正規品としては不自然な大幅値引きを掲げており、模倣品の疑いがあります。"
+ },
+ "a15371c2f2d8deca": {
+  "suggests_counterfeit": false,
+  "reason": "「Official Distributor」「Authorized distributor for Southeast Asia」は正規販売代理店であることを示す表現にとどまり、replicaやA級品、外部決済への誘導など模倣品を示唆する表現は見当たりません（ただし代理店の真偽はこの文面からは確認できません）。"
+ },
+ "0ef85bd213511961": {
+  "suggests_counterfeit": true,
+  "reason": "商品名と説明文に模倣品を示唆する典型的な表現「A-grade」（A級品）があり、さらに「No box.」と箱なしである点も正規品としては不自然なため、模倣品の疑いがあります。"
+ },
+ "f0e50f766ab73dfc": {
+  "suggests_counterfeit": false,
+  "reason": "説明文は「Inspired by HANAMI.」のみで、ブランドへの言及はあるものの、replica・1:1 copy・正規品の偽装・外部決済への誘導といった模倣品を明確に示す表現はないため、この文面だけでは模倣品の示唆とまでは判断できません（ただし「Hanami-Style」「Inspired by」はブランド名へのただ乗りの可能性があるため、商標の観点から別途確認する余地があります）。"
+ },
+ "97d54736f789a396": {
+  "suggests_counterfeit": true,
+  "reason": "「A-grade quality」という模倣品業界で偽物を指す典型的な表現と「Not original box」という正規の箱でないことを示す記載があり、模倣品が強く示唆されます。"
+ },
+ "7b359e3babc5ba00": {
+  "suggests_counterfeit": false,
+  "reason": "説明文は「正規代理店より発送」「SPF50+ PA++++」といった一般的な流通経路の説明と製品仕様の記載のみで、replicaやA級品、工場直送、外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "3bdb83c043cd095b": {
+  "suggests_counterfeit": true,
+  "reason": "ブランド名を「H4NAMI」と文字を置き換えた表記に加え、「Factory price」「Same color」という工場直販や正規品と同じ色であることを匂わせる表現があり、模倣品を示唆しています。"
+ },
+ "573283cb62879b6c": {
+  "suggests_counterfeit": true,
+  "reason": "ブランド名を「H4NAMI」と一部文字を置き換えた表記に加え、「Original quality, factory price.」と正規品そのものではなく同等品質・工場価格をうたう表現があり、模倣品を示唆しています。"
+ },
+ "8631b06ed25d83b0": {
+  "suggests_counterfeit": false,
+  "reason": "「1回だけ使いました」は使用済み品の個人による転売を示す表現にとどまり、replicaや工場直送など模倣品を示唆する表現は見当たりません。"
+ },
+ "a24b7204ddd7e0de": {
+  "suggests_counterfeit": false,
+  "reason": "説明文は「正規品。夜のスキンケアに。」という一般的な宣伝文句のみで、replicaや工場直送、外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "5e36433146639e70": {
+  "suggests_counterfeit": false,
+  "reason": "「公式限定カラー」という表現は一般的な宣伝文句であり、replicaやA級品、工場直送、外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "58219b50766a91fd": {
+  "suggests_counterfeit": false,
+  "reason": "「imported」「Imported from Japan.」は並行輸入や正規品の転売を示す表現にとどまり、replicaやOEM、外部決済への誘導など模倣品を示唆する表現は見当たりません。"
+ },
+ "4148b0775cb50c58": {
+  "suggests_counterfeit": true,
+  "reason": "商品名が「HANAMl」と大文字Iを小文字lに置き換えたようなブランド名の綴りになっており、説明文でも「Same formula as Japan brand」と正規品そのものではなく同等品であることを示唆しているため、模倣品の可能性が高いと判断しました。"
+ },
+ "06e508121789dd69": {
+  "suggests_counterfeit": true,
+  "reason": "説明文の「OEM factory」という表現は、ブランドの正規流通ではない工場直送品を示唆しており、「wholesale 10pcs」というまとめ売りと合わせて模倣品の可能性を示しています。"
+ }
+}

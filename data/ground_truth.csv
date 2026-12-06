@@ -1,0 +1,38 @@
+listing_id,label,label_reason
+L001,gray,未許可の転売（正規品の可能性）
+L002,counterfeit,同一出品者
+L003,counterfeit,なりすまし
+L004,counterfeit,商標の変形(l)＋低価格
+L005,counterfeit,なりすまし＋外部決済誘導
+L006,gray,未許可の販売店
+L007,counterfeit,replica＋同一出品者
+L008,counterfeit,同一出品者
+L009,gray,未許可の販売店
+L010,suspect,やや低価格・未許可
+L011,genuine,正規ストア
+L012,counterfeit,OEM＋卸売
+L013,gray,価格は正規に近い（要確認）
+L014,counterfeit,1:1 copy表記
+L015,counterfeit,replica表記
+L016,gray,未許可の販売店
+L017,counterfeit,変形商標(l)
+L018,dupe,比較広告（商標の参照）
+L019,counterfeit,inspired by表記＋商標使用
+L020,counterfeit,正規品と称する極端な低価格
+L021,gray,並行輸入（真贋不明）
+L022,benign,別ブランド
+L023,benign,一般名称・商標不使用
+L024,counterfeit,公式を装うなりすまし
+L025,genuine,正規代理店
+L026,counterfeit,A級品
+L027,counterfeit,inspired by
+L028,counterfeit,A級品＝模倣品の隠語
+L029,genuine,正規代理店
+L030,counterfeit,同一出品者
+L031,counterfeit,変形商標(4)＋工場価格
+L032,benign,個人の中古品
+L033,genuine,正規代理店
+L034,genuine,正規ストア
+L035,gray,並行輸入
+L036,counterfeit,同一出品者＋変形商標
+L037,counterfeit,卸売ロット＋OEM表記
